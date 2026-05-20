@@ -1,0 +1,55 @@
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\API Layer.dll.config
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\API Layer.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\API Layer.pdb
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Auth0.AuthenticationApi.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Auth0.Core.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.Bcl.TimeProvider.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Abstractions.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Newtonsoft.Json.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Buffers.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.IO.Pipelines.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Memory.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Numerics.Vectors.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Text.Encodings.Web.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Text.Json.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Utility.dll
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Auth0.AuthenticationApi.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Auth0.Core.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.Bcl.TimeProvider.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Abstractions.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Newtonsoft.Json.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Buffers.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.IO.Pipelines.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Memory.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Numerics.Vectors.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Text.Encodings.Web.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Text.Json.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Utility.pdb
+D:\programmin\first jorney\Cinema Client\API Layer\obj\Debug\API Layer.csproj.AssemblyReference.cache
+D:\programmin\first jorney\Cinema Client\API Layer\obj\Debug\API Layer.csproj.CoreCompileInputs.cache
+D:\programmin\first jorney\Cinema Client\API Layer\obj\Debug\API Layer.csproj.Up2Date
+D:\programmin\first jorney\Cinema Client\API Layer\obj\Debug\API Layer.dll
+D:\programmin\first jorney\Cinema Client\API Layer\obj\Debug\API Layer.pdb
+D:\programmin\first jorney\Cinema Client\API Layer\bin\Debug\Utility.dll.config

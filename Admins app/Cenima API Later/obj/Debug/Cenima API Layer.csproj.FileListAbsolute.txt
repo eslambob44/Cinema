@@ -1,0 +1,36 @@
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Cenima API Later.dll.config
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Cenima API Later.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Cenima API Later.pdb
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Newtonsoft.Json.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Buffers.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.IO.Pipelines.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Memory.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Numerics.Vectors.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Text.Encodings.Web.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Text.Json.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.ValueTuple.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Newtonsoft.Json.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Buffers.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.IO.Pipelines.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Memory.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Numerics.Vectors.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Text.Encodings.Web.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Text.Json.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\System.ValueTuple.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\obj\Debug\Cenima API Layer.csproj.AssemblyReference.cache
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\obj\Debug\Cenima API Layer.csproj.CoreCompileInputs.cache
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\obj\Debug\Cenima A.65CE7960.Up2Date
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\obj\Debug\Cenima API Later.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\obj\Debug\Cenima API Later.pdb
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\TMDbLib.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\TMDbLib.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Portable.System.DateTimeOnly.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Utility.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Utility.pdb
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cenima API Later\bin\Debug\Utility.dll.config

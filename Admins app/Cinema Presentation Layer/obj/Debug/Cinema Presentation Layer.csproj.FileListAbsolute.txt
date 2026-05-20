@@ -1,0 +1,93 @@
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Cinema Presentation Layer.exe.config
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Cinema Presentation Layer.exe
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Cinema Presentation Layer.pdb
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Cenima API Later.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Guna.UI2.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Utility.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Newtonsoft.Json.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Cenima API Later.pdb
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Cenima API Later.dll.config
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Utility.pdb
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Newtonsoft.Json.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema Presentation Layer.csproj.AssemblyReference.cache
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Email.frmVerifyEmail.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.frmLogin.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.frmMain.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.frmTest.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Properties.Resources.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.User.Controls.ctrlUserInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.User.frmAddNewUser.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.User.frmManageUsers.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.User.frmResetUserPassword.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.User.frmUserInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema Presentation Layer.csproj.GenerateResource.cache
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema Presentation Layer.csproj.CoreCompileInputs.cache
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema P.CE41F38F.Up2Date
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema Presentation Layer.exe
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema Presentation Layer.pdb
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema Presentation Layer.exe.config
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Email.frmEmailVerificationCode.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.User.frmChangePassword.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\TMDbLib.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\TMDbLib.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Http.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Options.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Buffers.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.IO.Pipelines.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Memory.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Numerics.Vectors.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Text.Encodings.Web.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Text.Json.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.ValueTuple.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Http.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Options.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Buffers.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.IO.Pipelines.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Memory.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Numerics.Vectors.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Text.Encodings.Web.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Text.Json.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\System.ValueTuple.xml
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.Controls.ctrlMovieInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.frmscheduleMovie.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.frmListShowTimes.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Portable.System.DateTimeOnly.dll
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.frmManageDiscounts.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.Controls.ctrlBaseDiscountInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.Controls.Discounts.ctrlMovieBasedDiscountInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.Controls.Discounts.ctrlGenraBasedDiscountInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.Controls.Discounts.ctrlShowTimeBasedDiscountInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.frmDiscountInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Discounts.frmAddNewDiscount.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Seats.SeatTypes.frmManageSeatTypes.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Seats.SeatTypes.frmAddEditSeatTypes.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Seats.Seats.Controls.ctrlSeatRow.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Seats.Seats.Controls.ctrlSeat.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Seats.Seats.frmManageSeats.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Seats.Seats.Controls.ctrlSeatInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Seats.Seats.frmSeatInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.Controls.ctrlShortTMDBMovieInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Client_Presentation.Movies.Controllers.ctrlShortMovieInfo.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Movies.frmListNowShowingMovies.resources
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\bin\Debug\Utility.dll.config
+D:\programmin\first jorney\Cinema\Cinema Presentation Layer\Cinema Presentation Layer\obj\Debug\Cinema_Presentation_Layer.Reports.Controls.ctrlTicketReport.resources

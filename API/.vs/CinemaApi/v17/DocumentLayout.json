@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\programmin\\first jorney\\Cinema\\API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eslam\\AppData\\Roaming\\Microsoft\\UserSecrets\\888e4526-ccca-409e-befe-1de50b24e197\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinemaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|solutionrelative:cinemaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinemaapi\\controllers\\seatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|solutionrelative:cinemaapi\\controllers\\seatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cimemabusinesslayer\\services\\userjwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|solutionrelative:cimemabusinesslayer\\services\\userjwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinemaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|solutionrelative:cinemaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinemaapi\\controllers\\movies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|solutionrelative:cinemaapi\\controllers\\movies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29252A3-DBA6-4A95-800D-D16083D427A9}|CinamaDataAccessLayer\\CinamaDataAccessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinamadataaccesslayer\\data\\clsmoviebookingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29252A3-DBA6-4A95-800D-D16083D427A9}|CinamaDataAccessLayer\\CinamaDataAccessLayer.csproj|solutionrelative:cinamadataaccesslayer\\data\\clsmoviebookingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cimemabusinesslayer\\clsmoviebooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|solutionrelative:cimemabusinesslayer\\clsmoviebooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cimemabusinesslayer\\clsmovieshowtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|solutionrelative:cimemabusinesslayer\\clsmovieshowtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cimemabusinesslayer\\clsmovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|solutionrelative:cimemabusinesslayer\\clsmovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinemaapi\\controllers\\moviebookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F7A2ED-4D67-4DFF-98F4-0BC6EE86C8E1}|CinemaApi\\CinemaApi.csproj|solutionrelative:cinemaapi\\controllers\\moviebookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29252A3-DBA6-4A95-800D-D16083D427A9}|CinamaDataAccessLayer\\CinamaDataAccessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinamadataaccesslayer\\data\\clspaymentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29252A3-DBA6-4A95-800D-D16083D427A9}|CinamaDataAccessLayer\\CinamaDataAccessLayer.csproj|solutionrelative:cinamadataaccesslayer\\data\\clspaymentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cimemabusinesslayer\\clspaypal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACA7983-F34B-4181-BFB7-16F85FAFB60C}|CimemaBusinessLayer\\CinemaBusinessLayer.csproj|solutionrelative:cimemabusinesslayer\\clspaypal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29252A3-DBA6-4A95-800D-D16083D427A9}|CinamaDataAccessLayer\\CinamaDataAccessLayer.csproj|d:\\programmin\\first jorney\\cinema\\api\\cinamadataaccesslayer\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29252A3-DBA6-4A95-800D-D16083D427A9}|CinamaDataAccessLayer\\CinamaDataAccessLayer.csproj|solutionrelative:cinamadataaccesslayer\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\Eslam\\AppData\\Roaming\\Microsoft\\UserSecrets\\888e4526-ccca-409e-befe-1de50b24e197\\secrets.json",
+              "ToolTip": "C:\\Users\\Eslam\\AppData\\Roaming\\Microsoft\\UserSecrets\\888e4526-ccca-409e-befe-1de50b24e197\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-20T13:32:04.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CinemaApi\\appsettings.json",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\appsettings.json",
+              "RelativeToolTip": "CinemaApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-20T13:30:24.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserJwtTokenService.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\Services\\UserJwtTokenService.cs",
+              "RelativeDocumentMoniker": "CimemaBusinessLayer\\Services\\UserJwtTokenService.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\Services\\UserJwtTokenService.cs",
+              "RelativeToolTip": "CimemaBusinessLayer\\Services\\UserJwtTokenService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAD4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:38:52.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Program.cs",
+              "RelativeDocumentMoniker": "CinemaApi\\Program.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Program.cs",
+              "RelativeToolTip": "CinemaApi\\Program.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAFkAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T13:45:01.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsMovieShowTime.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsMovieShowTime.cs",
+              "RelativeDocumentMoniker": "CimemaBusinessLayer\\clsMovieShowTime.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsMovieShowTime.cs",
+              "RelativeToolTip": "CimemaBusinessLayer\\clsMovieShowTime.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAEwDcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:59:51.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Movies.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Controllers\\Movies.cs",
+              "RelativeDocumentMoniker": "CinemaApi\\Controllers\\Movies.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Controllers\\Movies.cs",
+              "RelativeToolTip": "CinemaApi\\Controllers\\Movies.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:54:29.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsMovieBookingData.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinamaDataAccessLayer\\Data\\clsMovieBookingData.cs",
+              "RelativeDocumentMoniker": "CinamaDataAccessLayer\\Data\\clsMovieBookingData.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinamaDataAccessLayer\\Data\\clsMovieBookingData.cs",
+              "RelativeToolTip": "CinamaDataAccessLayer\\Data\\clsMovieBookingData.cs",
+              "ViewState": "AgIAAOEBAAAAAAAAAAAEwOQBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T13:02:45.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsPaymentData.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinamaDataAccessLayer\\Data\\clsPaymentData.cs",
+              "RelativeDocumentMoniker": "CinamaDataAccessLayer\\Data\\clsPaymentData.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinamaDataAccessLayer\\Data\\clsPaymentData.cs",
+              "RelativeToolTip": "CinamaDataAccessLayer\\Data\\clsPaymentData.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAawEcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T13:01:54.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "clsPaypal.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsPaypal.cs",
+              "RelativeDocumentMoniker": "CimemaBusinessLayer\\clsPaypal.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsPaypal.cs",
+              "RelativeToolTip": "CimemaBusinessLayer\\clsPaypal.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAIBJwOMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:46:37.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SeatController.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Controllers\\SeatController.cs",
+              "RelativeDocumentMoniker": "CinemaApi\\Controllers\\SeatController.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Controllers\\SeatController.cs",
+              "RelativeToolTip": "CinemaApi\\Controllers\\SeatController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAswIsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:12:48.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsMovie.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsMovie.cs",
+              "RelativeDocumentMoniker": "CimemaBusinessLayer\\clsMovie.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsMovie.cs",
+              "RelativeToolTip": "CimemaBusinessLayer\\clsMovie.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAiwFIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:04:16.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ShowTime.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinamaDataAccessLayer\\Models\\ShowTime.cs",
+              "RelativeDocumentMoniker": "CinamaDataAccessLayer\\Models\\ShowTime.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinamaDataAccessLayer\\Models\\ShowTime.cs",
+              "RelativeToolTip": "CinamaDataAccessLayer\\Models\\ShowTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T17:52:34.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsMovieBooking.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsMovieBooking.cs",
+              "RelativeDocumentMoniker": "CimemaBusinessLayer\\clsMovieBooking.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CimemaBusinessLayer\\clsMovieBooking.cs",
+              "RelativeToolTip": "CimemaBusinessLayer\\clsMovieBooking.cs",
+              "ViewState": "AgIAAHABAAAAAAAAAAAEwIEBAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T15:40:47.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MovieBookingController.cs",
+              "DocumentMoniker": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Controllers\\MovieBookingController.cs",
+              "RelativeDocumentMoniker": "CinemaApi\\Controllers\\MovieBookingController.cs",
+              "ToolTip": "D:\\programmin\\first jorney\\Cinema\\API\\CinemaApi\\Controllers\\MovieBookingController.cs",
+              "RelativeToolTip": "CinemaApi\\Controllers\\MovieBookingController.cs",
+              "ViewState": "AgIAAE8BAAAAAAAAAAAEwFMBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T15:41:47.753Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

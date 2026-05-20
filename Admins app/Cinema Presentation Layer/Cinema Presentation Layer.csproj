@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{414C5208-AD13-4376-8811-765BF72BA01F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Cinema_Presentation_Layer</RootNamespace>
+    <AssemblyName>Cinema Presentation Layer</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2">
+      <HintPath>..\..\..\..\..\Download\Guna_UI_Framework_v2.0.4.4_21_Feb_2023_for_Winforms_Downloadly.ir\Guna UI Framework v2.0.4.4 (21 Feb 2023) for Winforms\Crack\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.8\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Abstractions.9.0.8\lib\net462\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.9.0.8\lib\net462\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.9.0.8\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Http, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Http.9.0.8\lib\net462\Microsoft.Extensions.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.9.0.8\lib\net462\Microsoft.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.9.0.8\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Options.9.0.8\lib\net462\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Primitives.9.0.8\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Portable.System.DateTimeOnly, Version=9.0.1.0, Culture=neutral, PublicKeyToken=16fb7a27ac3b9689, processorArchitecture=MSIL">
+      <HintPath>..\packages\Portable.System.DateTimeOnly.9.0.1\lib\net462\Portable.System.DateTimeOnly.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.9.0.8\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.9.0.8\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http, Version=4.1.1.3, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Net.Http.4.3.4\lib\net46\System.Net.Http.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.4.3.0\lib\net462\System.Runtime.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security.Cryptography.Algorithms, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Algorithms.4.3.0\lib\net463\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Encoding.4.3.0\lib\net46\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Primitives.4.3.0\lib\net46\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.X509Certificates.4.3.0\lib\net461\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.9.0.8\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.9.0.8\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TMDbLib, Version=2.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\TMDbLib.2.3.0\lib\net45\TMDbLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Utility">
+      <HintPath>..\..\..\Utility\bin\Debug\Utility.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clsBaseControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="clsBaseForm.cs" />
+    <Compile Include="Discounts\frmAddNewDiscount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Discounts\frmAddNewDiscount.Designer.cs">
+      <DependentUpon>frmAddNewDiscount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Email\frmEmailVerificationCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Email\frmEmailVerificationCode.Designer.cs">
+      <DependentUpon>frmEmailVerificationCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Email\frmVerifyEmail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Email\frmVerifyEmail.Designer.cs">
+      <DependentUpon>frmVerifyEmail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTest.Designer.cs">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlBaseDiscountInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlBaseDiscountInfo.Designer.cs">
+      <DependentUpon>ctrlBaseDiscountInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movies\Controls\ctrlMovieInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Movies\Controls\ctrlMovieInfo.Designer.cs">
+      <DependentUpon>ctrlMovieInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movies\Controls\ctrlShortMovieInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Movies\Controls\ctrlShortMovieInfo.Designer.cs">
+      <DependentUpon>ctrlShortMovieInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movies\Controls\ctrlShortTMDBMovieInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Movies\Controls\ctrlShortTMDBMovieInfo.Designer.cs">
+      <DependentUpon>ctrlShortTMDBMovieInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlGenraBasedDiscountInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlGenraBasedDiscountInfo.Designer.cs">
+      <DependentUpon>ctrlGenraBasedDiscountInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlMovieBasedDiscountInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlMovieBasedDiscountInfo.Designer.cs">
+      <DependentUpon>ctrlMovieBasedDiscountInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlShowTimeBasedDiscountInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Discounts\Controls\ctrlShowTimeBasedDiscountInfo.Designer.cs">
+      <DependentUpon>ctrlShowTimeBasedDiscountInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discounts\Controls\IDiscountInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Discounts\Controls\IDiscountInfo.Designer.cs">
+      <DependentUpon>IDiscountInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discounts\frmDiscountInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Discounts\frmDiscountInfo.Designer.cs">
+      <DependentUpon>frmDiscountInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movies\frmListShowTimes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Movies\frmListShowTimes.Designer.cs">
+      <DependentUpon>frmListShowTimes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discounts\frmManageDiscounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Discounts\frmManageDiscounts.Designer.cs">
+      <DependentUpon>frmManageDiscounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movies\frmscheduleMovie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Movies\frmscheduleMovie.Designer.cs">
+      <DependentUpon>frmscheduleMovie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movies\frmListNowShowingMovies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Movies\frmListNowShowingMovies.Designer.cs">
+      <DependentUpon>frmListNowShowingMovies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\Controls\ctrlTicketReport.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Seats\Seats\Controls\ctrlSeat.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Seats\Seats\Controls\ctrlSeat.Designer.cs">
+      <DependentUpon>ctrlSeat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seats\Seats\Controls\ctrlSeatInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Seats\Seats\Controls\ctrlSeatInfo.Designer.cs">
+      <DependentUpon>ctrlSeatInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seats\Seats\Controls\ctrlSeatRow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Seats\Seats\Controls\ctrlSeatRow.Designer.cs">
+      <DependentUpon>ctrlSeatRow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seats\Seats\frmManageSeats.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seats\Seats\frmManageSeats.Designer.cs">
+      <DependentUpon>frmManageSeats.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seats\Seats\frmSeatInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seats\Seats\frmSeatInfo.Designer.cs">
+      <DependentUpon>frmSeatInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seats\SeatTypes\frmAddEditSeatTypes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seats\SeatTypes\frmAddEditSeatTypes.Designer.cs">
+      <DependentUpon>frmAddEditSeatTypes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seats\SeatTypes\frmManageSeatTypes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seats\SeatTypes\frmManageSeatTypes.Designer.cs">
+      <DependentUpon>frmManageSeatTypes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs" />
+    <Compile Include="User\Controls\ctrlUserInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="User\Controls\ctrlUserInfo.Designer.cs">
+      <DependentUpon>ctrlUserInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\frmAddNewUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\frmAddNewUser.Designer.cs">
+      <DependentUpon>frmAddNewUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\frmChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\frmChangePassword.Designer.cs">
+      <DependentUpon>frmChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\frmManageUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\frmManageUsers.Designer.cs">
+      <DependentUpon>frmManageUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\frmResetUserPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\frmResetUserPassword.Designer.cs">
+      <DependentUpon>frmResetUserPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\frmUserInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\frmUserInfo.Designer.cs">
+      <DependentUpon>frmUserInfo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Discounts\frmAddNewDiscount.resx">
+      <DependentUpon>frmAddNewDiscount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Email\frmEmailVerificationCode.resx">
+      <DependentUpon>frmEmailVerificationCode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Email\frmVerifyEmail.resx">
+      <DependentUpon>frmVerifyEmail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTest.resx">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Discounts\Controls\ctrlBaseDiscountInfo.resx">
+      <DependentUpon>ctrlBaseDiscountInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Movies\Controls\ctrlMovieInfo.resx">
+      <DependentUpon>ctrlMovieInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Movies\Controls\ctrlShortMovieInfo.resx">
+      <DependentUpon>ctrlShortMovieInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Movies\Controls\ctrlShortTMDBMovieInfo.resx">
+      <DependentUpon>ctrlShortTMDBMovieInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Discounts\Controls\ctrlGenraBasedDiscountInfo.resx">
+      <DependentUpon>ctrlGenraBasedDiscountInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Discounts\Controls\ctrlMovieBasedDiscountInfo.resx">
+      <DependentUpon>ctrlMovieBasedDiscountInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Discounts\Controls\ctrlShowTimeBasedDiscountInfo.resx">
+      <DependentUpon>ctrlShowTimeBasedDiscountInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Discounts\frmDiscountInfo.resx">
+      <DependentUpon>frmDiscountInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Movies\frmListShowTimes.resx">
+      <DependentUpon>frmListShowTimes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Discounts\frmManageDiscounts.resx">
+      <DependentUpon>frmManageDiscounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Movies\frmscheduleMovie.resx">
+      <DependentUpon>frmscheduleMovie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Movies\frmListNowShowingMovies.resx">
+      <DependentUpon>frmListNowShowingMovies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Reports\Controls\ctrlTicketReport.resx">
+      <DependentUpon>ctrlTicketReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seats\Seats\Controls\ctrlSeat.resx">
+      <DependentUpon>ctrlSeat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seats\Seats\Controls\ctrlSeatInfo.resx">
+      <DependentUpon>ctrlSeatInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seats\Seats\Controls\ctrlSeatRow.resx">
+      <DependentUpon>ctrlSeatRow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seats\Seats\frmManageSeats.resx">
+      <DependentUpon>frmManageSeats.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seats\Seats\frmSeatInfo.resx">
+      <DependentUpon>frmSeatInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seats\SeatTypes\frmAddEditSeatTypes.resx">
+      <DependentUpon>frmAddEditSeatTypes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seats\SeatTypes\frmManageSeatTypes.resx">
+      <DependentUpon>frmManageSeatTypes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\Controls\ctrlUserInfo.resx">
+      <DependentUpon>ctrlUserInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\frmAddNewUser.resx">
+      <DependentUpon>frmAddNewUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\frmChangePassword.resx">
+      <DependentUpon>frmChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\frmManageUsers.resx">
+      <DependentUpon>frmManageUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\frmResetUserPassword.resx">
+      <DependentUpon>frmResetUserPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\frmUserInfo.resx">
+      <DependentUpon>frmUserInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cenima API Later\Cenima API Layer.csproj">
+      <Project>{51b36ffa-9fba-4366-b42a-ede2be92b74f}</Project>
+      <Name>Cenima API Layer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Seats\SeatTypes\Controls\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
