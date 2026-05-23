@@ -10,7 +10,7 @@ Meanwhile, customers can book movies, request refunds, or resolve issues if thei
 - SQL Server database
 - Used ADO.NET in the first half of the project, then switched to Entity Framework Core for simplicity and maintainability
 - ASP.NET Core Identity for customer management
-- Integrated with TMDB API to fetch movie information
+- Integrated with [TMDB](https://developer.themoviedb.org/docs/getting-started) API to fetch movie information
 - Integrated PayPal as a payment gateway
 - Used Hangfire to manage background jobs such as sending emails
 - Built the frontend desktop applications for both admins and customers using WinForms
