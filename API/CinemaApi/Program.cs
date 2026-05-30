@@ -6,8 +6,11 @@ using CinamaDataAccessLayer.Stores;
 using CinemaApi;
 using CinemaApi.Authorization;
 using CinemaApi.Options;
+using CinemaApi.Seads;
 using CinemaBusinessLayer;
 using CinemaBusinessLayer.Services;
+using Hangfire;
+using Hangfire.SqlServer;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
@@ -15,9 +18,8 @@ using Microsoft.AspNetCore.Identity.UI.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Identity.Client;
 using Microsoft.IdentityModel.Tokens;
+using System;
 using System.Threading.RateLimiting;
-using Hangfire;
-using Hangfire.SqlServer;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -80,6 +82,12 @@ builder.Services.AddScoped<clsMovieBooking>();
 builder.Services.AddScoped<IPaymentService,clsPaypal>();
 builder.Services.AddScoped<clsPaymentData>();
 builder.Services.AddScoped<IAuthorizationHandler, MovieBookingOwnedByCustomerHandler>();
+builder.Services.AddScoped<ISeeder, SeatTypeSeeder>();
+builder.Services.AddScoped<ISeeder, SeatsSeeder>();
+builder.Services.AddScoped<ISeeder, RoleSeeder>();
+builder.Services.AddScoped<ISeeder, AdminSeeder>();
+builder.Services.AddScoped<ISeeder, DiscountTypeSeeder>();
+builder.Services.AddScoped<ApplicationSeeder>();
 
 builder.Services.AddRateLimiter(options =>
 {
@@ -179,7 +187,14 @@ app.UseRateLimiter();
 app.UseAuthorization();
 
 app.MapControllers();
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+    db.Database.Migrate();
 
+    var seeder = scope.ServiceProvider.GetRequiredService<ApplicationSeeder>();
+    await seeder.SeedAllAsync(db, scope.ServiceProvider);
+}
 
 
 app.Run();
